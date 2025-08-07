@@ -4,7 +4,7 @@ This wiki is dedicated to everything Markdown—syntax, styling, best practices,
 
 ## 🚀 Quick Links
 
-- [Getting Started with Markdown](./getting-started.md)  
+- [Getting Started with Markdown](./🚀 Getting Started With Markdown)  
   Learn the basics: headings, lists, links, images, and more.
 
 - [Markdown Syntax Reference](./syntax.md)  
