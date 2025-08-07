@@ -1,7 +1,3 @@
-# 📑 Table of Contents
-
-- [Home](./Home)
-
 ## Guides
 - [Getting Started](getting-started.md)
 - [Markdown Syntax Reference](syntax.md)
