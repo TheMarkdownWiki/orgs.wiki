@@ -1,6 +1,6 @@
 # 📑 Table of Contents
 
-- [Home](Home.md)
+- [Home](./Home)
 
 ## Guides
 - [Getting Started](getting-started.md)
